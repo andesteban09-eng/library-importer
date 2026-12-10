@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Documentos y portadas
+*.pdf
+*.png
+*.jpg
+*.jpeg
+
+# Diagnósticos locales
+diagnostico*.txt
+validacion*.txt
+mapa_paginas*.txt
+
+# Configuración local
+config.local.yaml
+
+# Distribución
+build/
+dist/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
